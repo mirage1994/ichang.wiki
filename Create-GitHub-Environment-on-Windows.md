@@ -1,6 +1,6 @@
 Steps to create GitHub environment on Windows.
 For GUI Users:
-1. Download GitHub Desktop from https://desktop.github.com/
+1. Download GitHub Desktop from [GitHub Desktop](https://desktop.github.com/)
 2. Open GitHub Desktop 
 3. Follow the prompts to sign in to your account.
 4. Configure your user information (this only happens the first time you run the application).
@@ -80,5 +80,5 @@ For Command Line Users:
 
 Reference:
 1. [GitHub Pages from GitHub Desktop](https://services.github.com/on-demand/github-desktop/)
-2. [GitHub Pages from the Command Line](https://services.github.com/on-demand/github-cli/)https://services.github.com/on-demand/github-cli/
+2. [GitHub Pages from the Command Line](https://services.github.com/on-demand/github-cli/)
 
